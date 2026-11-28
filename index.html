@@ -42,6 +42,49 @@
         
         /* TWO COLUMN GRID FOR SKILLS & LANGUAGES */
         .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        
+        /* GALLERY GRID (2 GAMBAR SATU BARIS) */
+        .activity-gallery {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+            margin-top: 15px;
+        }
+        .gallery-card {
+            background: #f9fbfd;
+            border: 1px solid #e0e6ed;
+            border-radius: 8px;
+            padding: 12px;
+            text-align: center;
+            margin: 0;
+        }
+        .gallery-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 6px;
+            display: block;
+        }
+        .gallery-card figcaption {
+            margin-top: 10px;
+            font-size: 0.88rem;
+            color: #444;
+            line-height: 1.4;
+        }
+        .gallery-card figcaption strong {
+            display: block;
+            color: #0d3b66;
+            font-size: 0.95rem;
+            margin-bottom: 3px;
+        }
+        @media (max-width: 600px) {
+            .activity-gallery {
+                grid-template-columns: 1fr;
+            }
+            .gallery-card img {
+                height: 180px;
+            }
+        }
     </style>
 </head>
 <body>
@@ -259,6 +302,75 @@
                     <li><strong>Booth Facilitator Do It 4.0 Festival Islamic Business School</strong> (9/6/2026) Facilitated a Halal-themed booth, explaining the concepts of halal, haram, and syubhah (doubtful matters) to the Changlun community in a clear and engaging way.</li>
                     <li><strong>Student Liaison & Promotions Coordinator for Halal Executive Programme</strong> (20/10/2026) Served as the liaison between the Institute of Halal management Universiti Utara Malaysia and fellow students for the “Halal Executive Programme”, promoting the programme to Muamalat students through direct outreach and communicating with the organiser to confirm arrangements and relay participant information</li>
                 </ul>
+            </div>
+            <!-- ACTIVITIES GALLERY -->
+            <div class="timeline-item" style="margin-top: 30px;">
+                <h3 style="color: #0d3b66; border-bottom: 1px solid #ddd; padding-bottom: 4px; margin-bottom: 12px;">Activity Highlights & Gallery</h3>
+                <div class="activity-gallery">
+                    <figure class="gallery-card">
+                        <img src="aqidahclass" alt="Participation Aqidah Class">
+                        <figcaption>
+                            <strong>Participation Aqidah Class</strong>
+                            As an attendee of the Aqidah Class.
+                        </figcaption>
+                    </figure>
+
+                    <figure class="gallery-card">
+                        <img src="excoperkim" alt="Exco PERKIM club">
+                        <figcaption>
+                            <strong>Exco PERKIM club</strong>
+                            Appointed as Secretary of the Spiritual and Character Development Exco of the PERKIM Club.
+                        </figcaption>
+                    </figure>
+
+                    <figure class="gallery-card">
+                        <img src="Ketuaexcokerohanianmuads" alt="Head Exco MuAds">
+                        <figcaption>
+                            <strong>Head Exco MuAds</strong>
+                            Head of the Spiritual Executive Committee, Muamalat Administration Club.
+                        </figcaption>
+                    </figure>
+
+                    <figure class="gallery-card">
+                        <img src="pengarahhenshin" alt="Programme Director: Let's Henshin">
+                        <figcaption>
+                            <strong>Programme Director: Let's Henshin</strong>
+                            Has led the Programme at SK Felda Chuping, Perlis.
+                        </figcaption>
+                    </figure>
+
+                    <figure class="gallery-card">
+                        <img src="moderatorpodcast" alt="Podcast Moderator">
+                        <figcaption>
+                            <strong>Podcast Moderator</strong>
+                            Has led a podcast entitled "Profit is needed, but barakah is a must".
+                        </figcaption>
+                    </figure>
+
+                    <figure class="gallery-card">
+                        <img src="anugerahdekan" alt="Dean's List Award">
+                        <figcaption>
+                            <strong>Dean's List Award</strong>
+                            Has earned the Dean's Award in two consecutive semesters (Semesters 2 and 3).
+                        </figcaption>
+                    </figure>
+
+                    <figure class="gallery-card">
+                        <img src="faraidtelegramtutorial" alt="Faraid Telegram Calculation Tutorial">
+                        <figcaption>
+                            <strong>Faraid Telegram Calculation Tutorial</strong>
+                            Designed teaching materials and instructional videos on Faraid cases to support Muamalat Administration students.
+                        </figcaption>
+                    </figure>
+
+                    <figure class="gallery-card">
+                        <img src="Faraid Tutorial Feedback" alt="Faraid Tutorial Feedback">
+                        <figcaption>
+                            <strong>Faraid Tutorial Feedback</strong>
+                            Successfully helped students gain a good understanding of Faraid.
+                        </figcaption>
+                    </figure>
+                </div>
             </div>
         </div>
 
